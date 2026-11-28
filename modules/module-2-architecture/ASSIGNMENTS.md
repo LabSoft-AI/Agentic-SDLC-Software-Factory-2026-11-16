@@ -7,7 +7,7 @@
 | 3 | @SrdjanV375 | [agentic-sdlc-srdjan-vujadinovic](https://github.com/SrdjanV375/agentic-sdlc-srdjan-vujadinovic) | [#9](https://github.com/SrdjanV375/agentic-sdlc-srdjan-vujadinovic/pull/9) | 🟢 Merged | @momokrunic |
 | 4 | @Tornado200 | [agentic-sdlc-nemanja-vucic](https://github.com/Tornado200/agentic-sdlc-nemanja-vucic) | [#8](https://github.com/Tornado200/agentic-sdlc-nemanja-vucic/pull/8) | 🟢 Merged | @momokrunic |
 | 5 | @an1raM | [agentic-sdlc-marina-todorovic](https://github.com/an1raM/agentic-sdlc-marina-todorovic) | [#8](https://github.com/an1raM/agentic-sdlc-marina-todorovic/pull/8) | 🟢 Merged | @momokrunic |
-| 6 | @antonic00 | [agentic-sdlc-aleksandar-antonic](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic) | [#9](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic/pull/9) | ✅ Approved | @momokrunic |
+| 6 | @antonic00 | [agentic-sdlc-aleksandar-antonic](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic) | [#9](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic/pull/9) | 🟢 Merged | @momokrunic |
 | 7 | @bagi002 | [agentic-sdlc-blagoje-milosevic](https://github.com/bagi002/agentic-sdlc-blagoje-milosevic) | [#8](https://github.com/bagi002/agentic-sdlc-blagoje-milosevic/pull/8) | 🟢 Merged | @momokrunic |
 | 8 | @bosniciva | [agentic-sdlc-iva-bosnic](https://github.com/bosniciva/agentic-sdlc-iva-bosnic) | [#8](https://github.com/bosniciva/agentic-sdlc-iva-bosnic/pull/8) | 🟢 Merged | @momokrunic |
 | 9 | @damjanovicteodora36 | [agentic-sdlc-teodora-damjanovic](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic) | [#9](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic/pull/9) | 🟢 Merged | @momokrunic |
