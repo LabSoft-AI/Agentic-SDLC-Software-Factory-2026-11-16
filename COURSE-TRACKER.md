@@ -61,7 +61,7 @@ Project consultations (presence not mandatory)
 |---|---------|-------|-------|----------------------|
 | | | | | |
 
-**Presentation day — Project presentations (mandatory)**
+**Friday 04.12.2026 — Project presentations and final test (mandatory)**
 
 ## Student Directory
 
