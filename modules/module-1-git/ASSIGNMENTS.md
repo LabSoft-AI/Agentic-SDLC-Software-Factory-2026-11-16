@@ -14,7 +14,7 @@
 | 10 | @lukatodor | [agentic-sdlc-luka-todor](https://github.com/lukatodor/agentic-sdlc-luka-todor) | [#9](https://github.com/lukatodor/agentic-sdlc-luka-todor/pull/9) | 🟢 Merged | @momokrunic |
 | 11 | @marija072 | [agentic-sdlc-marija-poznic](https://github.com/marija072/agentic-sdlc-marija-poznic) | [#7](https://github.com/marija072/agentic-sdlc-marija-poznic/pull/7) | 🟢 Merged | @momokrunic |
 | 12 | @milicarad03 | [agentic-sdlc-milica-radivojevic](https://github.com/milicarad03/agentic-sdlc-milica-radivojevic) | [#7](https://github.com/milicarad03/agentic-sdlc-milica-radivojevic/pull/7) | 🟢 Merged | @momokrunic |
-| 13 | @mmmmsc | [agentic-sdlc-mirjana-scekic](https://github.com/mmmmsc/agentic-sdlc-mirjana-scekic) | [#8](https://github.com/mmmmsc/agentic-sdlc-mirjana-scekic/pull/8) | 🔴 Changes Requested | @momokrunic |
+| 13 | @mmmmsc | [agentic-sdlc-mirjana-scekic](https://github.com/mmmmsc/agentic-sdlc-mirjana-scekic) | [#8](https://github.com/mmmmsc/agentic-sdlc-mirjana-scekic/pull/8) | 🟢 Merged | @momokrunic |
 | 14 | @natasa03 | [agentic-sdlc-natasa-savic](https://github.com/natasa03/agentic-sdlc-natasa-savic) | [#7](https://github.com/natasa03/agentic-sdlc-natasa-savic/pull/7) | 🟢 Merged | @momokrunic |
 | 15 | @ninaaee | [agentic-sdlc-nikolina-eric](https://github.com/ninaaee/agentic-sdlc-nikolina-eric) | [#7](https://github.com/ninaaee/agentic-sdlc-nikolina-eric/pull/7) | 🟢 Merged | @momokrunic |
 | 16 | @r4d0v1c | [agentic-sdlc-luka-radovic](https://github.com/r4d0v1c/agentic-sdlc-luka-radovic) | [#7](https://github.com/r4d0v1c/agentic-sdlc-luka-radovic/pull/7) | 🟢 Merged | @momokrunic |

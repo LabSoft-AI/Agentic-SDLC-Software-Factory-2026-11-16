@@ -12,7 +12,7 @@
 | 8 | @bosniciva | [agentic-sdlc-iva-bosnic](https://github.com/bosniciva/agentic-sdlc-iva-bosnic) | [#9](https://github.com/bosniciva/agentic-sdlc-iva-bosnic/pull/9) | 🟢 Merged | @momokrunic |
 | 9 | @damjanovicteodora36 | [agentic-sdlc-teodora-damjanovic](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic) | [#10](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic/pull/10) | 🟢 Merged | @momokrunic |
 | 10 | @lukatodor | [agentic-sdlc-luka-todor](https://github.com/lukatodor/agentic-sdlc-luka-todor) | [#12](https://github.com/lukatodor/agentic-sdlc-luka-todor/pull/12) | 🟢 Merged | @momokrunic |
-| 11 | @marija072 | [agentic-sdlc-marija-poznic](https://github.com/marija072/agentic-sdlc-marija-poznic) | — | ⬜ Not started | — |
+| 11 | @marija072 | [agentic-sdlc-marija-poznic](https://github.com/marija072/agentic-sdlc-marija-poznic) | [#9](https://github.com/marija072/agentic-sdlc-marija-poznic/pull/9) | ✅ Approved | @momokrunic |
 | 12 | @milicarad03 | [agentic-sdlc-milica-radivojevic](https://github.com/milicarad03/agentic-sdlc-milica-radivojevic) | [#9](https://github.com/milicarad03/agentic-sdlc-milica-radivojevic/pull/9) | 🟢 Merged | @momokrunic |
 | 13 | @mmmmsc | [agentic-sdlc-mirjana-scekic](https://github.com/mmmmsc/agentic-sdlc-mirjana-scekic) | — | ⬜ Not started | — |
 | 14 | @natasa03 | [agentic-sdlc-natasa-savic](https://github.com/natasa03/agentic-sdlc-natasa-savic) | — | ⬜ Not started | — |
