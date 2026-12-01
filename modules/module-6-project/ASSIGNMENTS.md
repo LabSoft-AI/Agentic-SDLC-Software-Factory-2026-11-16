@@ -7,7 +7,7 @@
 | 3 | @SrdjanV375 | — | [agentic-sdlc-srdjan-vujadinovic](https://github.com/SrdjanV375/agentic-sdlc-srdjan-vujadinovic) | — | ⬜ Not started | — |
 | 4 | @Tornado200 | — | [agentic-sdlc-nemanja-vucic](https://github.com/Tornado200/agentic-sdlc-nemanja-vucic) | — | ⬜ Not started | — |
 | 5 | @an1raM | — | [agentic-sdlc-marina-todorovic](https://github.com/an1raM/agentic-sdlc-marina-todorovic) | — | ⬜ Not started | — |
-| 6 | @antonic00 | — | [agentic-sdlc-aleksandar-antonic](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic) | — | ⬜ Not started | — |
+| 6 | @antonic00 | — | [agentic-sdlc-aleksandar-antonic](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic) | [#15](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic/pull/15) | 🟢 Merged | @momokrunic |
 | 7 | @bagi002 | — | [agentic-sdlc-blagoje-milosevic](https://github.com/bagi002/agentic-sdlc-blagoje-milosevic) | — | ⬜ Not started | — |
 | 8 | @bosniciva | — | [agentic-sdlc-iva-bosnic](https://github.com/bosniciva/agentic-sdlc-iva-bosnic) | — | ⬜ Not started | — |
 | 9 | @damjanovicteodora36 | — | [agentic-sdlc-teodora-damjanovic](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic) | — | ⬜ Not started | — |
@@ -22,6 +22,6 @@
 | 18 | @relunaria | — | [agentic-sdlc-arina-osinnikova](https://github.com/relunaria/agentic-sdlc-arina-osinnikova) | — | ⬜ Not started | — |
 | 19 | @resetarp | — | [agentic-sdlc-petar-resetar](https://github.com/resetarp/agentic-sdlc-petar-resetar) | — | ⬜ Not started | — |
 | 20 | @vasicka | — | [agentic-sdlc-isidora-vasic](https://github.com/vasicka/agentic-sdlc-isidora-vasic) | — | ⬜ Not started | — |
-| 21 | @vitomirmalinovic | — | [agentic-sdlc-vitomir-malinovic](https://github.com/vitomirmalinovic/agentic-sdlc-vitomir-malinovic) | — | ⬜ Not started | — |
+| 21 | @vitomirmalinovic | — | [agentic-sdlc-vitomir-malinovic](https://github.com/vitomirmalinovic/agentic-sdlc-vitomir-malinovic) | [#13](https://github.com/vitomirmalinovic/agentic-sdlc-vitomir-malinovic/pull/13) | 🟢 Merged | @momokrunic |
 
 Legend: 🟢 Merged | ✅ Approved | 🟡 Open | 🔴 Changes Requested | ⬜ Not started
