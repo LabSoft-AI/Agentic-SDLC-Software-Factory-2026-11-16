@@ -13,14 +13,15 @@
 | 9 | @damjanovicteodora36 | [agentic-sdlc-teodora-damjanovic](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic) | [#13](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic/pull/13) | 🟢 Merged | @momokrunic |
 | 10 | @lukatodor | [agentic-sdlc-luka-todor](https://github.com/lukatodor/agentic-sdlc-luka-todor) | [#14](https://github.com/lukatodor/agentic-sdlc-luka-todor/pull/14) | 🟢 Merged | @momokrunic |
 | 11 | @marija072 | [agentic-sdlc-marija-poznic](https://github.com/marija072/agentic-sdlc-marija-poznic) | — | ⬜ Not started | — |
-| 12 | @milicarad03 | [agentic-sdlc-milica-radivojevic](https://github.com/milicarad03/agentic-sdlc-milica-radivojevic) | [#12](https://github.com/milicarad03/agentic-sdlc-milica-radivojevic/pull/12) | 🟢 Merged | @momokrunic |
-| 13 | @mmmmsc | [agentic-sdlc-mirjana-scekic](https://github.com/mmmmsc/agentic-sdlc-mirjana-scekic) | — | ⬜ Not started | — |
-| 14 | @natasa03 | [agentic-sdlc-natasa-savic](https://github.com/natasa03/agentic-sdlc-natasa-savic) | — | ⬜ Not started | — |
-| 15 | @ninaaee | [agentic-sdlc-nikolina-eric](https://github.com/ninaaee/agentic-sdlc-nikolina-eric) | — | ⬜ Not started | — |
-| 16 | @r4d0v1c | [agentic-sdlc-luka-radovic](https://github.com/r4d0v1c/agentic-sdlc-luka-radovic) | [#14](https://github.com/r4d0v1c/agentic-sdlc-luka-radovic/pull/14) | 🟢 Merged | @momokrunic |
-| 17 | @relunaria | [agentic-sdlc-arina-osinnikova](https://github.com/relunaria/agentic-sdlc-arina-osinnikova) | [#12](https://github.com/relunaria/agentic-sdlc-arina-osinnikova/pull/12) | 🟢 Merged | @momokrunic |
-| 18 | @resetarp | [agentic-sdlc-petar-resetar](https://github.com/resetarp/agentic-sdlc-petar-resetar) | [#19](https://github.com/resetarp/agentic-sdlc-petar-resetar/pull/19) | 🟢 Merged | @momokrunic |
-| 19 | @vasicka | [agentic-sdlc-isidora-vasic](https://github.com/vasicka/agentic-sdlc-isidora-vasic) | [#14](https://github.com/vasicka/agentic-sdlc-isidora-vasic/pull/14) | 🟢 Merged | @momokrunic |
-| 20 | @vitomirmalinovic | [agentic-sdlc-vitomir-malinovic](https://github.com/vitomirmalinovic/agentic-sdlc-vitomir-malinovic) | [#11](https://github.com/vitomirmalinovic/agentic-sdlc-vitomir-malinovic/pull/11) | ✅ Approved | @momokrunic |
+| 12 | @marijanac14 | [agentic-sdlc-marijana-celic](https://github.com/marijanac14/agentic-sdlc-marijana-celic) | — | ⬜ Not started | — |
+| 13 | @milicarad03 | [agentic-sdlc-milica-radivojevic](https://github.com/milicarad03/agentic-sdlc-milica-radivojevic) | [#12](https://github.com/milicarad03/agentic-sdlc-milica-radivojevic/pull/12) | 🟢 Merged | @momokrunic |
+| 14 | @mmmmsc | [agentic-sdlc-mirjana-scekic](https://github.com/mmmmsc/agentic-sdlc-mirjana-scekic) | — | ⬜ Not started | — |
+| 15 | @natasa03 | [agentic-sdlc-natasa-savic](https://github.com/natasa03/agentic-sdlc-natasa-savic) | — | ⬜ Not started | — |
+| 16 | @ninaaee | [agentic-sdlc-nikolina-eric](https://github.com/ninaaee/agentic-sdlc-nikolina-eric) | — | ⬜ Not started | — |
+| 17 | @r4d0v1c | [agentic-sdlc-luka-radovic](https://github.com/r4d0v1c/agentic-sdlc-luka-radovic) | [#14](https://github.com/r4d0v1c/agentic-sdlc-luka-radovic/pull/14) | 🟢 Merged | @momokrunic |
+| 18 | @relunaria | [agentic-sdlc-arina-osinnikova](https://github.com/relunaria/agentic-sdlc-arina-osinnikova) | [#12](https://github.com/relunaria/agentic-sdlc-arina-osinnikova/pull/12) | 🟢 Merged | @momokrunic |
+| 19 | @resetarp | [agentic-sdlc-petar-resetar](https://github.com/resetarp/agentic-sdlc-petar-resetar) | [#19](https://github.com/resetarp/agentic-sdlc-petar-resetar/pull/19) | 🟢 Merged | @momokrunic |
+| 20 | @vasicka | [agentic-sdlc-isidora-vasic](https://github.com/vasicka/agentic-sdlc-isidora-vasic) | [#14](https://github.com/vasicka/agentic-sdlc-isidora-vasic/pull/14) | 🟢 Merged | @momokrunic |
+| 21 | @vitomirmalinovic | [agentic-sdlc-vitomir-malinovic](https://github.com/vitomirmalinovic/agentic-sdlc-vitomir-malinovic) | [#11](https://github.com/vitomirmalinovic/agentic-sdlc-vitomir-malinovic/pull/11) | ✅ Approved | @momokrunic |
 
 Legend: 🟢 Merged | ✅ Approved | 🟡 Open | 🔴 Changes Requested | ⬜ Not started
