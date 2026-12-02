@@ -3,18 +3,18 @@
 | # | Student | Kata | Repository | PR | Status | Reviewers |
 |---|---|---|---|---|---|---|
 | 1 | @Milos341 | — | [agentic-sdlc-milos-markovic](https://github.com/Milos341/agentic-sdlc-milos-markovic) | — | ⬜ Not started | — |
-| 2 | @Ouleg | — | [agentic-sdlc-oleg-ponjevic](https://github.com/Ouleg/agentic-sdlc-oleg-ponjevic) | [#23](https://github.com/Ouleg/agentic-sdlc-oleg-ponjevic/pull/23) | 🟢 Merged | @momokrunic |
+| 2 | @Ouleg | — | [agentic-sdlc-oleg-ponjevic](https://github.com/Ouleg/agentic-sdlc-oleg-ponjevic) | — | ⬜ Not started | — |
 | 3 | @SrdjanV375 | — | [agentic-sdlc-srdjan-vujadinovic](https://github.com/SrdjanV375/agentic-sdlc-srdjan-vujadinovic) | — | ⬜ Not started | — |
 | 4 | @Tornado200 | — | [agentic-sdlc-nemanja-vucic](https://github.com/Tornado200/agentic-sdlc-nemanja-vucic) | — | ⬜ Not started | — |
 | 5 | @an1raM | — | [agentic-sdlc-marina-todorovic](https://github.com/an1raM/agentic-sdlc-marina-todorovic) | — | ⬜ Not started | — |
-| 6 | @antonic00 | — | [agentic-sdlc-aleksandar-antonic](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic) | [#15](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic/pull/15) | 🟢 Merged | @momokrunic |
+| 6 | @antonic00 | — | [agentic-sdlc-aleksandar-antonic](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic) | — | ⬜ Not started | — |
 | 7 | @bagi002 | — | [agentic-sdlc-blagoje-milosevic](https://github.com/bagi002/agentic-sdlc-blagoje-milosevic) | — | ⬜ Not started | — |
 | 8 | @bosniciva | — | [agentic-sdlc-iva-bosnic](https://github.com/bosniciva/agentic-sdlc-iva-bosnic) | — | ⬜ Not started | — |
 | 9 | @damjanovicteodora36 | — | [agentic-sdlc-teodora-damjanovic](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic) | — | ⬜ Not started | — |
 | 10 | @lukatodor | — | [agentic-sdlc-luka-todor](https://github.com/lukatodor/agentic-sdlc-luka-todor) | — | ⬜ Not started | — |
 | 11 | @marija072 | — | [agentic-sdlc-marija-poznic](https://github.com/marija072/agentic-sdlc-marija-poznic) | — | ⬜ Not started | — |
 | 12 | @marijanac14 | — | [agentic-sdlc-marijana-celic](https://github.com/marijanac14/agentic-sdlc-marijana-celic) | — | ⬜ Not started | — |
-| 13 | @milicarad03 | — | [agentic-sdlc-milica-radivojevic](https://github.com/milicarad03/agentic-sdlc-milica-radivojevic) | [#15](https://github.com/milicarad03/agentic-sdlc-milica-radivojevic/pull/15) | 🟢 Merged | @momokrunic |
+| 13 | @milicarad03 | — | [agentic-sdlc-milica-radivojevic](https://github.com/milicarad03/agentic-sdlc-milica-radivojevic) | — | ⬜ Not started | — |
 | 14 | @mmmmsc | — | [agentic-sdlc-mirjana-scekic](https://github.com/mmmmsc/agentic-sdlc-mirjana-scekic) | — | ⬜ Not started | — |
 | 15 | @natasa03 | — | [agentic-sdlc-natasa-savic](https://github.com/natasa03/agentic-sdlc-natasa-savic) | — | ⬜ Not started | — |
 | 16 | @ninaaee | — | [agentic-sdlc-nikolina-eric](https://github.com/ninaaee/agentic-sdlc-nikolina-eric) | — | ⬜ Not started | — |
@@ -22,6 +22,6 @@
 | 18 | @relunaria | — | [agentic-sdlc-arina-osinnikova](https://github.com/relunaria/agentic-sdlc-arina-osinnikova) | — | ⬜ Not started | — |
 | 19 | @resetarp | — | [agentic-sdlc-petar-resetar](https://github.com/resetarp/agentic-sdlc-petar-resetar) | — | ⬜ Not started | — |
 | 20 | @vasicka | — | [agentic-sdlc-isidora-vasic](https://github.com/vasicka/agentic-sdlc-isidora-vasic) | [#16](https://github.com/vasicka/agentic-sdlc-isidora-vasic/pull/16) | ✅ Approved | @momokrunic |
-| 21 | @vitomirmalinovic | — | [agentic-sdlc-vitomir-malinovic](https://github.com/vitomirmalinovic/agentic-sdlc-vitomir-malinovic) | [#13](https://github.com/vitomirmalinovic/agentic-sdlc-vitomir-malinovic/pull/13) | 🟢 Merged | @momokrunic |
+| 21 | @vitomirmalinovic | — | [agentic-sdlc-vitomir-malinovic](https://github.com/vitomirmalinovic/agentic-sdlc-vitomir-malinovic) | — | ⬜ Not started | — |
 
 Legend: 🟢 Merged | ✅ Approved | 🟡 Open | 🔴 Changes Requested | ⬜ Not started
