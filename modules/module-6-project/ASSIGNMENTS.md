@@ -21,7 +21,7 @@
 | 17 | @r4d0v1c | — | [agentic-sdlc-luka-radovic](https://github.com/r4d0v1c/agentic-sdlc-luka-radovic) | — | ⬜ Not started | — |
 | 18 | @relunaria | — | [agentic-sdlc-arina-osinnikova](https://github.com/relunaria/agentic-sdlc-arina-osinnikova) | — | ⬜ Not started | — |
 | 19 | @resetarp | — | [agentic-sdlc-petar-resetar](https://github.com/resetarp/agentic-sdlc-petar-resetar) | — | ⬜ Not started | — |
-| 20 | @vasicka | — | [agentic-sdlc-isidora-vasic](https://github.com/vasicka/agentic-sdlc-isidora-vasic) | [#16](https://github.com/vasicka/agentic-sdlc-isidora-vasic/pull/16) | ✅ Approved | @momokrunic |
+| 20 | @vasicka | — | [agentic-sdlc-isidora-vasic](https://github.com/vasicka/agentic-sdlc-isidora-vasic) | [#16](https://github.com/vasicka/agentic-sdlc-isidora-vasic/pull/16) | 🟢 Merged | @momokrunic |
 | 21 | @vitomirmalinovic | — | [agentic-sdlc-vitomir-malinovic](https://github.com/vitomirmalinovic/agentic-sdlc-vitomir-malinovic) | — | ⬜ Not started | — |
 
 Legend: 🟢 Merged | ✅ Approved | 🟡 Open | 🔴 Changes Requested | ⬜ Not started
