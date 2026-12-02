@@ -18,9 +18,9 @@
 | 14 | @mmmmsc | [agentic-sdlc-mirjana-scekic](https://github.com/mmmmsc/agentic-sdlc-mirjana-scekic) | [#14](https://github.com/mmmmsc/agentic-sdlc-mirjana-scekic/pull/14) | 🟢 Merged | @momokrunic |
 | 15 | @natasa03 | [agentic-sdlc-natasa-savic](https://github.com/natasa03/agentic-sdlc-natasa-savic) | [#12](https://github.com/natasa03/agentic-sdlc-natasa-savic/pull/12) | 🔴 Changes Requested | @momokrunic |
 | 16 | @ninaaee | [agentic-sdlc-nikolina-eric](https://github.com/ninaaee/agentic-sdlc-nikolina-eric) | [#11](https://github.com/ninaaee/agentic-sdlc-nikolina-eric/pull/11) | 🟢 Merged | @momokrunic |
-| 17 | @r4d0v1c | [agentic-sdlc-luka-radovic](https://github.com/r4d0v1c/agentic-sdlc-luka-radovic) | [#14](https://github.com/r4d0v1c/agentic-sdlc-luka-radovic/pull/14) | 🟢 Merged | @momokrunic |
+| 17 | @r4d0v1c | [agentic-sdlc-luka-radovic](https://github.com/r4d0v1c/agentic-sdlc-luka-radovic) | [#15](https://github.com/r4d0v1c/agentic-sdlc-luka-radovic/pull/15) | 🟢 Merged | @momokrunic |
 | 18 | @relunaria | [agentic-sdlc-arina-osinnikova](https://github.com/relunaria/agentic-sdlc-arina-osinnikova) | [#12](https://github.com/relunaria/agentic-sdlc-arina-osinnikova/pull/12) | 🟢 Merged | @momokrunic |
-| 19 | @resetarp | [agentic-sdlc-petar-resetar](https://github.com/resetarp/agentic-sdlc-petar-resetar) | [#19](https://github.com/resetarp/agentic-sdlc-petar-resetar/pull/19) | 🟢 Merged | @momokrunic |
+| 19 | @resetarp | [agentic-sdlc-petar-resetar](https://github.com/resetarp/agentic-sdlc-petar-resetar) | [#20](https://github.com/resetarp/agentic-sdlc-petar-resetar/pull/20) | ✅ Approved | @momokrunic |
 | 20 | @vasicka | [agentic-sdlc-isidora-vasic](https://github.com/vasicka/agentic-sdlc-isidora-vasic) | [#14](https://github.com/vasicka/agentic-sdlc-isidora-vasic/pull/14) | 🟢 Merged | @momokrunic |
 | 21 | @vitomirmalinovic | [agentic-sdlc-vitomir-malinovic](https://github.com/vitomirmalinovic/agentic-sdlc-vitomir-malinovic) | [#11](https://github.com/vitomirmalinovic/agentic-sdlc-vitomir-malinovic/pull/11) | 🟢 Merged | @momokrunic |
 
