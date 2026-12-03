@@ -12,8 +12,8 @@
 | 8 | @bosniciva | [agentic-sdlc-iva-bosnic](https://github.com/bosniciva/agentic-sdlc-iva-bosnic) | [#12](https://github.com/bosniciva/agentic-sdlc-iva-bosnic/pull/12) | 🟢 Merged | @momokrunic |
 | 9 | @damjanovicteodora36 | [agentic-sdlc-teodora-damjanovic](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic) | [#13](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic/pull/13) | 🟢 Merged | @momokrunic |
 | 10 | @lukatodor | [agentic-sdlc-luka-todor](https://github.com/lukatodor/agentic-sdlc-luka-todor) | [#14](https://github.com/lukatodor/agentic-sdlc-luka-todor/pull/14) | 🟢 Merged | @momokrunic |
-| 11 | @marija072 | [agentic-sdlc-marija-poznic](https://github.com/marija072/agentic-sdlc-marija-poznic) | [#12](https://github.com/marija072/agentic-sdlc-marija-poznic/pull/12) | 🔴 Changes Requested | @momokrunic |
-| 12 | @marijanac14 | [agentic-sdlc-marijana-celic](https://github.com/marijanac14/agentic-sdlc-marijana-celic) | — | ⬜ Not started | — |
+| 11 | @marija072 | [agentic-sdlc-marija-poznic](https://github.com/marija072/agentic-sdlc-marija-poznic) | [#12](https://github.com/marija072/agentic-sdlc-marija-poznic/pull/12) | ✅ Approved | @momokrunic |
+| 12 | @marijanac14 | [agentic-sdlc-marijana-celic](https://github.com/marijanac14/agentic-sdlc-marijana-celic) | [#10](https://github.com/marijanac14/agentic-sdlc-marijana-celic/pull/10) | ✅ Approved | @momokrunic |
 | 13 | @milicarad03 | [agentic-sdlc-milica-radivojevic](https://github.com/milicarad03/agentic-sdlc-milica-radivojevic) | [#12](https://github.com/milicarad03/agentic-sdlc-milica-radivojevic/pull/12) | 🟢 Merged | @momokrunic |
 | 14 | @mmmmsc | [agentic-sdlc-mirjana-scekic](https://github.com/mmmmsc/agentic-sdlc-mirjana-scekic) | [#14](https://github.com/mmmmsc/agentic-sdlc-mirjana-scekic/pull/14) | 🟢 Merged | @momokrunic |
 | 15 | @natasa03 | [agentic-sdlc-natasa-savic](https://github.com/natasa03/agentic-sdlc-natasa-savic) | [#12](https://github.com/natasa03/agentic-sdlc-natasa-savic/pull/12) | 🟢 Merged | @momokrunic |
