@@ -98,7 +98,23 @@ The README is the first thing anyone sees. Make it professional. Include build i
 
 ---
 
-## Slide 8: Grading (45 pts)
+## Slide 8: Bonus — Designing the Loop
+**Type:** content
+**Content:**
+- Optional: +5 points
+- Reads `docs/user-stories/README.md` and builds the story queue
+- Picks one story and feeds it to the TDD/BDD agent
+- Waits until every scenario in that story is GREEN
+- Updates the inventory and moves to the next story
+- Stops on failure and reports the Scenario ID
+- Config: `.kiro/agents/story-orchestrator.json` or `.opencode/agents/story-orchestrator.md`
+
+**Notes:**
+Designing the Loop means building an orchestrator that drives the TDD/BDD agent through the story queue. Instead of copying each story into the TDD/BDD agent by hand, the orchestrator does it: one story at a time, wait for GREEN, update progress, repeat. Guardrails matter: it must not write code itself, must not commit RED, and must stop on the first failing scenario instead of skipping ahead. Include the config and a run log in your final PR.
+
+---
+
+## Slide 9: Grading (45 pts + 5 bonus)
 **Type:** content
 **Content:**
 | Criterion | Points |
@@ -108,28 +124,28 @@ The README is the first thing anyone sees. Make it professional. Include build i
 | TDD discipline visible in CI/CD history | 10 |
 | Sphinx documentation site on GitHub Pages | 5 |
 | Professional README + LICENSE | 5 |
+| **Bonus:** Designing the Loop (story orchestrator agent, optional) | +5 |
 
 **Notes:**
-The biggest chunk is "kata works" — 15 points. If I can clone your repo, run docker build and docker run, and the kata works, that's 15 points. TDD discipline is the second biggest — I look at your CI/CD history for incremental GREEN commits.
+The biggest chunk is "kata works" — 15 points. If I can clone your repo, run docker build and docker run, and the kata works, that's 15 points. TDD discipline is the second biggest — I look at your CI/CD history for incremental GREEN commits. The bonus is optional: an orchestrator agent that feeds one story at a time to your TDD/BDD agent and stops only when the story queue is empty.
 
 ---
 
-## Slide 9: Timeline
+## Slide 10: Timeline
 **Type:** content
 **Content:**
 | Day | Activity |
 |-----|----------|
-| Mon 20.4. | Project consultation (not mandatory) |
-| Wed 22.4. | Project consultation (not mandatory) |
-| **Fri 24.4.** | **Project presentations** |
+| Mon 30.11. | Project consultation (not mandatory) |
+| **Fri 04.12.** | **Project presentations + final test (mandatory)** |
 
 **Notes:**
-Monday and Wednesday are open consultation days — come if you're stuck. Friday is presentations. Be ready to demo your kata and show your CI/CD pipeline.
+Monday is the open consultation day — come if you're stuck. Friday 04.12 is the project presentation and the final test. Be ready to demo your kata, show your CI/CD pipeline, and answer questions on the architecture and process.
 
 ---
 
-## Slide 10: Go Build
-**Type:** closing
+## Slide 11: Go Build
+**Type:** storytelling
 **Content:**
 You have all the agents.
 You have all the tools.
