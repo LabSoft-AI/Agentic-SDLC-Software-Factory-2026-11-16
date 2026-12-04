@@ -8,11 +8,11 @@
 | 4 | @Tornado200 | — | [agentic-sdlc-nemanja-vucic](https://github.com/Tornado200/agentic-sdlc-nemanja-vucic) | [#14](https://github.com/Tornado200/agentic-sdlc-nemanja-vucic/pull/14) | 🟢 Merged | @momokrunic |
 | 5 | @an1raM | — | [agentic-sdlc-marina-todorovic](https://github.com/an1raM/agentic-sdlc-marina-todorovic) | — | ⬜ Not started | — |
 | 6 | @antonic00 | — | [agentic-sdlc-aleksandar-antonic](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic) | [#27](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic/pull/27) | 🟢 Merged | @momokrunic |
-| 7 | @bagi002 | — | [agentic-sdlc-blagoje-milosevic](https://github.com/bagi002/agentic-sdlc-blagoje-milosevic) | [#14](https://github.com/bagi002/agentic-sdlc-blagoje-milosevic/pull/14) | ✅ Approved | @momokrunic |
+| 7 | @bagi002 | — | [agentic-sdlc-blagoje-milosevic](https://github.com/bagi002/agentic-sdlc-blagoje-milosevic) | [#14](https://github.com/bagi002/agentic-sdlc-blagoje-milosevic/pull/14) | 🟢 Merged | @momokrunic |
 | 8 | @bosniciva | — | [agentic-sdlc-iva-bosnic](https://github.com/bosniciva/agentic-sdlc-iva-bosnic) | — | ⬜ Not started | — |
 | 9 | @damjanovicteodora36 | — | [agentic-sdlc-teodora-damjanovic](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic) | [#15](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic/pull/15) | 🟢 Merged | @momokrunic |
 | 10 | @lukatodor | — | [agentic-sdlc-luka-todor](https://github.com/lukatodor/agentic-sdlc-luka-todor) | [#28](https://github.com/lukatodor/agentic-sdlc-luka-todor/pull/28) | 🟢 Merged | @momokrunic |
-| 11 | @marija072 | — | [agentic-sdlc-marija-poznic](https://github.com/marija072/agentic-sdlc-marija-poznic) | [#36](https://github.com/marija072/agentic-sdlc-marija-poznic/pull/36) | 🔴 Changes Requested | @momokrunic |
+| 11 | @marija072 | — | [agentic-sdlc-marija-poznic](https://github.com/marija072/agentic-sdlc-marija-poznic) | [#36](https://github.com/marija072/agentic-sdlc-marija-poznic/pull/36) | ✅ Approved | @momokrunic |
 | 12 | @marijanac14 | — | [agentic-sdlc-marijana-celic](https://github.com/marijanac14/agentic-sdlc-marijana-celic) | [#12](https://github.com/marijanac14/agentic-sdlc-marijana-celic/pull/12) | ✅ Approved | @momokrunic |
 | 13 | @milicarad03 | — | [agentic-sdlc-milica-radivojevic](https://github.com/milicarad03/agentic-sdlc-milica-radivojevic) | [#34](https://github.com/milicarad03/agentic-sdlc-milica-radivojevic/pull/34) | ✅ Approved | @momokrunic |
 | 14 | @mmmmsc | — | [agentic-sdlc-mirjana-scekic](https://github.com/mmmmsc/agentic-sdlc-mirjana-scekic) | [#36](https://github.com/mmmmsc/agentic-sdlc-mirjana-scekic/pull/36) | 🟢 Merged | @momokrunic |
