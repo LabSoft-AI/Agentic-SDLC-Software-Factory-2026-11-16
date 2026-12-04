@@ -4,33 +4,34 @@ Location: _TBD_ | Time: _TBD_
 
 ## 🏆 Leaderboard
 
-| Rank | Student | 🟢 Merged | ✅ Approved | 🟡 Open | 🔴 Rejected | Score | Streak |
-|------|---------|-----------|------------|---------|-------------|-------|--------|
-| 🥇 | [@vasicka](https://github.com/vasicka/agentic-sdlc-isidora-vasic/pulls) ⚡⚡⚡⚡⚡ | 6 | 0 | 0 | 0 | 45 | 🔥 6 |
-| 🥈 | [@bagi002](https://github.com/bagi002/agentic-sdlc-blagoje-milosevic/pulls) ⚡ | 6 | 0 | 0 | 0 | 33 | 🔥 6 |
-| 🥉 | [@Milos341](https://github.com/Milos341/agentic-sdlc-milos-markovic/pulls) | 6 | 0 | 0 | 0 | 30 | 🔥 6 |
-| 🥉 | [@Ouleg](https://github.com/Ouleg/agentic-sdlc-oleg-ponjevic/pulls) | 6 | 0 | 0 | 0 | 30 | 🔥 6 |
-| 🥉 | [@SrdjanV375](https://github.com/SrdjanV375/agentic-sdlc-srdjan-vujadinovic/pulls) | 6 | 0 | 0 | 0 | 30 | 🔥 6 |
-| 🥉 | [@Tornado200](https://github.com/Tornado200/agentic-sdlc-nemanja-vucic/pulls) | 6 | 0 | 0 | 0 | 30 | 🔥 6 |
-| 🥉 | [@antonic00](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic/pulls) | 6 | 0 | 0 | 0 | 30 | 🔥 6 |
-| 🥉 | [@damjanovicteodora36](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic/pulls) | 6 | 0 | 0 | 0 | 30 | 🔥 6 |
-| 🥉 | [@lukatodor](https://github.com/lukatodor/agentic-sdlc-luka-todor/pulls) | 6 | 0 | 0 | 0 | 30 | 🔥 6 |
-| 🥉 | [@marija072](https://github.com/marija072/agentic-sdlc-marija-poznic/pulls) | 6 | 0 | 0 | 0 | 30 | 🔥 6 |
-| 🥉 | [@marijanac14](https://github.com/marijanac14/agentic-sdlc-marijana-celic/pulls) | 6 | 0 | 0 | 0 | 30 | 🔥 6 |
-| 🥉 | [@milicarad03](https://github.com/milicarad03/agentic-sdlc-milica-radivojevic/pulls) | 6 | 0 | 0 | 0 | 30 | 🔥 6 |
-| 🥉 | [@mmmmsc](https://github.com/mmmmsc/agentic-sdlc-mirjana-scekic/pulls) | 6 | 0 | 0 | 0 | 30 | 🔥 6 |
-| 🥉 | [@natasa03](https://github.com/natasa03/agentic-sdlc-natasa-savic/pulls) | 6 | 0 | 0 | 0 | 30 | 🔥 6 |
-| 🥉 | [@ninaaee](https://github.com/ninaaee/agentic-sdlc-nikolina-eric/pulls) | 6 | 0 | 0 | 0 | 30 | 🔥 6 |
-| 🥉 | [@r4d0v1c](https://github.com/r4d0v1c/agentic-sdlc-luka-radovic/pulls) | 6 | 0 | 0 | 0 | 30 | 🔥 6 |
-| 🥉 | [@resetarp](https://github.com/resetarp/agentic-sdlc-petar-resetar/pulls) | 6 | 0 | 0 | 0 | 30 | 🔥 6 |
-| 18 | [@bosniciva](https://github.com/bosniciva/agentic-sdlc-iva-bosnic/pulls) | 5 | 1 | 0 | 0 | 29 | 🔥 6 |
-| 18 | [@relunaria](https://github.com/relunaria/agentic-sdlc-arina-osinnikova/pulls) | 5 | 1 | 0 | 0 | 29 | 🔥 6 |
-| 20 | [@an1raM](https://github.com/an1raM/agentic-sdlc-marina-todorovic/pulls) | 5 | 0 | 0 | 0 | 25 | 🔥 5 |
-| 20 | [@vitomirmalinovic](https://github.com/vitomirmalinovic/agentic-sdlc-vitomir-malinovic/pulls) | 5 | 0 | 0 | 0 | 25 | 🔥 5 |
+| Rank | Student | 🟢 Merged | ✅ Approved | 🟡 Open | 🔴 Rejected | Score | Bonus | Streak |
+|------|---------|-----------|------------|---------|-------------|-------|-------|--------|
+| 🥇 | [@vasicka](https://github.com/vasicka/agentic-sdlc-isidora-vasic/pulls) ⚡⚡⚡⚡⚡ | 6 | 0 | 0 | 0 | 45 | — | 🔥 6 |
+| 🥈 | [@bagi002](https://github.com/bagi002/agentic-sdlc-blagoje-milosevic/pulls) ⚡ | 6 | 0 | 0 | 0 | 33 | +5 | 🔥 6 |
+| 🥉 | [@Milos341](https://github.com/Milos341/agentic-sdlc-milos-markovic/pulls) | 6 | 0 | 0 | 0 | 30 | — | 🔥 6 |
+| 🥉 | [@Ouleg](https://github.com/Ouleg/agentic-sdlc-oleg-ponjevic/pulls) | 6 | 0 | 0 | 0 | 30 | +5 | 🔥 6 |
+| 🥉 | [@SrdjanV375](https://github.com/SrdjanV375/agentic-sdlc-srdjan-vujadinovic/pulls) | 6 | 0 | 0 | 0 | 30 | +5 | 🔥 6 |
+| 🥉 | [@Tornado200](https://github.com/Tornado200/agentic-sdlc-nemanja-vucic/pulls) | 6 | 0 | 0 | 0 | 30 | — | 🔥 6 |
+| 🥉 | [@antonic00](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic/pulls) | 6 | 0 | 0 | 0 | 30 | — | 🔥 6 |
+| 🥉 | [@bosniciva](https://github.com/bosniciva/agentic-sdlc-iva-bosnic/pulls) | 6 | 0 | 0 | 0 | 30 | — | 🔥 6 |
+| 🥉 | [@damjanovicteodora36](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic/pulls) | 6 | 0 | 0 | 0 | 30 | — | 🔥 6 |
+| 🥉 | [@lukatodor](https://github.com/lukatodor/agentic-sdlc-luka-todor/pulls) | 6 | 0 | 0 | 0 | 30 | — | 🔥 6 |
+| 🥉 | [@marija072](https://github.com/marija072/agentic-sdlc-marija-poznic/pulls) | 6 | 0 | 0 | 0 | 30 | — | 🔥 6 |
+| 🥉 | [@marijanac14](https://github.com/marijanac14/agentic-sdlc-marijana-celic/pulls) | 6 | 0 | 0 | 0 | 30 | — | 🔥 6 |
+| 🥉 | [@milicarad03](https://github.com/milicarad03/agentic-sdlc-milica-radivojevic/pulls) | 6 | 0 | 0 | 0 | 30 | — | 🔥 6 |
+| 🥉 | [@mmmmsc](https://github.com/mmmmsc/agentic-sdlc-mirjana-scekic/pulls) | 6 | 0 | 0 | 0 | 30 | — | 🔥 6 |
+| 🥉 | [@natasa03](https://github.com/natasa03/agentic-sdlc-natasa-savic/pulls) | 6 | 0 | 0 | 0 | 30 | — | 🔥 6 |
+| 🥉 | [@ninaaee](https://github.com/ninaaee/agentic-sdlc-nikolina-eric/pulls) | 6 | 0 | 0 | 0 | 30 | — | 🔥 6 |
+| 🥉 | [@r4d0v1c](https://github.com/r4d0v1c/agentic-sdlc-luka-radovic/pulls) | 6 | 0 | 0 | 0 | 30 | — | 🔥 6 |
+| 🥉 | [@resetarp](https://github.com/resetarp/agentic-sdlc-petar-resetar/pulls) | 6 | 0 | 0 | 0 | 30 | — | 🔥 6 |
+| 19 | [@relunaria](https://github.com/relunaria/agentic-sdlc-arina-osinnikova/pulls) | 5 | 1 | 0 | 0 | 29 | — | 🔥 6 |
+| 19 | [@an1raM](https://github.com/an1raM/agentic-sdlc-marina-todorovic/pulls) | 5 | 1 | 0 | 0 | 29 | — | 🔥 6 |
+| 21 | [@vitomirmalinovic](https://github.com/vitomirmalinovic/agentic-sdlc-vitomir-malinovic/pulls) | 5 | 0 | 0 | 0 | 25 | — | 🔥 5 |
 
 **Scoring:** 🟡 Open = 2 pts | ✅ Approved = 4 pts | 🟢 Merged = 5 pts | 🔴 Changes Requested = 1 pt
 **Streak:** Consecutive modules with a PR submitted 🔥
-**Bonus:** First to merge a module PR = +3 pts ⚡
+**First merge:** First to merge a module PR = +3 pts ⚡
+**Project bonus:** Module 6 story orchestrator = +5 pts (Bonus column, added to the final project grade)
 
 ### Grading Breakdown (100 pts total)
 
@@ -75,7 +76,7 @@ Project consultations (presence not mandatory)
 | 5 | [@an1raM](https://github.com/an1raM/agentic-sdlc-marina-todorovic) | [#7](https://github.com/an1raM/agentic-sdlc-marina-todorovic/pull/7) 🟢 | [#8](https://github.com/an1raM/agentic-sdlc-marina-todorovic/pull/8) 🟢 | [#9](https://github.com/an1raM/agentic-sdlc-marina-todorovic/pull/9) 🟢 | [#12](https://github.com/an1raM/agentic-sdlc-marina-todorovic/pull/12) 🟢 | [#14](https://github.com/an1raM/agentic-sdlc-marina-todorovic/pull/14) 🟢 | ⬜ |
 | 6 | [@antonic00](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic) | [#2](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic/pull/2) 🟢 | [#9](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic/pull/9) 🟢 | [#10](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic/pull/10) 🟢 | [#11](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic/pull/11) 🟢 | [#13](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic/pull/13) 🟢 | [#27](https://github.com/antonic00/agentic-sdlc-aleksandar-antonic/pull/27) 🟢 |
 | 7 | [@bagi002](https://github.com/bagi002/agentic-sdlc-blagoje-milosevic) | [#7](https://github.com/bagi002/agentic-sdlc-blagoje-milosevic/pull/7) 🟢 | [#8](https://github.com/bagi002/agentic-sdlc-blagoje-milosevic/pull/8) 🟢 | [#9](https://github.com/bagi002/agentic-sdlc-blagoje-milosevic/pull/9) 🟢 | [#10](https://github.com/bagi002/agentic-sdlc-blagoje-milosevic/pull/10) 🟢 | [#12](https://github.com/bagi002/agentic-sdlc-blagoje-milosevic/pull/12) 🟢 | [#14](https://github.com/bagi002/agentic-sdlc-blagoje-milosevic/pull/14) 🟢 |
-| 8 | [@bosniciva](https://github.com/bosniciva/agentic-sdlc-iva-bosnic) | [#7](https://github.com/bosniciva/agentic-sdlc-iva-bosnic/pull/7) 🟢 | [#8](https://github.com/bosniciva/agentic-sdlc-iva-bosnic/pull/8) 🟢 | [#9](https://github.com/bosniciva/agentic-sdlc-iva-bosnic/pull/9) 🟢 | [#11](https://github.com/bosniciva/agentic-sdlc-iva-bosnic/pull/11) 🟢 | [#12](https://github.com/bosniciva/agentic-sdlc-iva-bosnic/pull/12) 🟢 | [#14](https://github.com/bosniciva/agentic-sdlc-iva-bosnic/pull/14) ✅ |
+| 8 | [@bosniciva](https://github.com/bosniciva/agentic-sdlc-iva-bosnic) | [#7](https://github.com/bosniciva/agentic-sdlc-iva-bosnic/pull/7) 🟢 | [#8](https://github.com/bosniciva/agentic-sdlc-iva-bosnic/pull/8) 🟢 | [#9](https://github.com/bosniciva/agentic-sdlc-iva-bosnic/pull/9) 🟢 | [#11](https://github.com/bosniciva/agentic-sdlc-iva-bosnic/pull/11) 🟢 | [#12](https://github.com/bosniciva/agentic-sdlc-iva-bosnic/pull/12) 🟢 | [#14](https://github.com/bosniciva/agentic-sdlc-iva-bosnic/pull/14) 🟢 |
 | 9 | [@damjanovicteodora36](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic) | [#7](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic/pull/7) 🟢 | [#9](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic/pull/9) 🟢 | [#10](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic/pull/10) 🟢 | [#11](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic/pull/11) 🟢 | [#13](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic/pull/13) 🟢 | [#15](https://github.com/damjanovicteodora36/agentic-sdlc-teodora-damjanovic/pull/15) 🟢 |
 | 10 | [@lukatodor](https://github.com/lukatodor/agentic-sdlc-luka-todor) | [#9](https://github.com/lukatodor/agentic-sdlc-luka-todor/pull/9) 🟢 | [#11](https://github.com/lukatodor/agentic-sdlc-luka-todor/pull/11) 🟢 | [#12](https://github.com/lukatodor/agentic-sdlc-luka-todor/pull/12) 🟢 | [#13](https://github.com/lukatodor/agentic-sdlc-luka-todor/pull/13) 🟢 | [#14](https://github.com/lukatodor/agentic-sdlc-luka-todor/pull/14) 🟢 | [#28](https://github.com/lukatodor/agentic-sdlc-luka-todor/pull/28) 🟢 |
 | 11 | [@marija072](https://github.com/marija072/agentic-sdlc-marija-poznic) | [#7](https://github.com/marija072/agentic-sdlc-marija-poznic/pull/7) 🟢 | [#8](https://github.com/marija072/agentic-sdlc-marija-poznic/pull/8) 🟢 | [#9](https://github.com/marija072/agentic-sdlc-marija-poznic/pull/9) 🟢 | [#10](https://github.com/marija072/agentic-sdlc-marija-poznic/pull/10) 🟢 | [#12](https://github.com/marija072/agentic-sdlc-marija-poznic/pull/12) 🟢 | [#36](https://github.com/marija072/agentic-sdlc-marija-poznic/pull/36) 🟢 |
