@@ -19,7 +19,7 @@
 | 15 | @natasa03 | — | [agentic-sdlc-natasa-savic](https://github.com/natasa03/agentic-sdlc-natasa-savic) | [#14](https://github.com/natasa03/agentic-sdlc-natasa-savic/pull/14) | 🟢 Merged | @momokrunic |
 | 16 | @ninaaee | — | [agentic-sdlc-nikolina-eric](https://github.com/ninaaee/agentic-sdlc-nikolina-eric) | [#13](https://github.com/ninaaee/agentic-sdlc-nikolina-eric/pull/13) | 🟢 Merged | @momokrunic |
 | 17 | @r4d0v1c | — | [agentic-sdlc-luka-radovic](https://github.com/r4d0v1c/agentic-sdlc-luka-radovic) | [#17](https://github.com/r4d0v1c/agentic-sdlc-luka-radovic/pull/17) | 🟢 Merged | @momokrunic |
-| 18 | @relunaria | — | [agentic-sdlc-arina-osinnikova](https://github.com/relunaria/agentic-sdlc-arina-osinnikova) | [#34](https://github.com/relunaria/agentic-sdlc-arina-osinnikova/pull/34) | ✅ Approved | @momokrunic |
+| 18 | @relunaria | — | [agentic-sdlc-arina-osinnikova](https://github.com/relunaria/agentic-sdlc-arina-osinnikova) | [#34](https://github.com/relunaria/agentic-sdlc-arina-osinnikova/pull/34) | 🟢 Merged | @momokrunic |
 | 19 | @resetarp | — | [agentic-sdlc-petar-resetar](https://github.com/resetarp/agentic-sdlc-petar-resetar) | [#24](https://github.com/resetarp/agentic-sdlc-petar-resetar/pull/24) | 🟢 Merged | @momokrunic |
 | 20 | @vasicka | — | [agentic-sdlc-isidora-vasic](https://github.com/vasicka/agentic-sdlc-isidora-vasic) | [#16](https://github.com/vasicka/agentic-sdlc-isidora-vasic/pull/16) | 🟢 Merged | @momokrunic |
 | 21 | @vitomirmalinovic | — | [agentic-sdlc-vitomir-malinovic](https://github.com/vitomirmalinovic/agentic-sdlc-vitomir-malinovic) | — | ⬜ Not started | — |
