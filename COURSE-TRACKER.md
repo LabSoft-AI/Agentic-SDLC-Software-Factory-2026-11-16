@@ -5,7 +5,7 @@ Location: _TBD_ | Time: _TBD_
 ## 🏆 Leaderboard
 
 | Rank | Student | 🟢 Merged | ✅ Approved | 🟡 Open | 🔴 Rejected | Score | Bonus | Streak |
-|------|---------|-----------|------------|---------|-------------|-------|-------|-------|-------|-------|-------|-------|-------|-------|--------|
+|------|---------|-----------|------------|---------|-------------|-------|-------|--------|
 | 🥇 | [@vasicka](https://github.com/vasicka/agentic-sdlc-isidora-vasic/pulls) ⚡⚡⚡⚡⚡ | 6 | 0 | 0 | 0 | 45 | — | 🔥 6 |
 | 🥈 | [@bagi002](https://github.com/bagi002/agentic-sdlc-blagoje-milosevic/pulls) ⚡ | 6 | 0 | 0 | 0 | 33 | — | 🔥 6 |
 | 🥉 | [@Milos341](https://github.com/Milos341/agentic-sdlc-milos-markovic/pulls) | 6 | 0 | 0 | 0 | 30 | — | 🔥 6 |
